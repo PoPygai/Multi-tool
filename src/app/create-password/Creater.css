@@ -1,5 +1,6 @@
-.creator{
 
+.title-topic{
+    margin-bottom: 20px;
 }
 .creator-section{
     padding-block: 20px;
@@ -35,3 +36,60 @@
     display: flex;
     column-gap: 10px;
 }
+/*=====================    Password Checked     ===================*/
+
+.creator-checked{
+    text-align: center;
+}
+.creator-checked__form{
+    margin-bottom: 100px;
+}
+
+.creator-checked__inp{
+    padding: 5px;
+    width: 50%;
+    height: 55px;
+    border-radius: var(--border-radius);
+    border: 2px solid var(--gray);
+    margin-right: 20px;
+}
+
+
+
+
+
+/*======================= rating =================*/
+.rating{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    column-gap: 20px;
+
+}
+.rating-list{
+    display: flex;
+    column-gap: 3px;
+}
+.rating-item{
+    width: 15px;
+    height: 45px;
+    background-color: var(--gray);
+}
+.rating-title{
+    font-size: 25px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
