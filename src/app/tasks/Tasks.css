@@ -1,0 +1,22 @@
+.tasks-item{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius:var(--border-radius);
+    border: 1px solid var(--gray);
+    height: 70px;
+    padding-inline: 10px;
+    column-gap: 20px;
+}
+/*.tasks-item:hover{} todo */
+.tasks-item:not(:last-child){
+    margin-bottom: 10px;
+}
+
+/*.tasks-item__inp::  todo make biggest*/
+.task-item-main{
+    display: flex;
+    flex:1;
+    text-align: left;
+    height: 100%;
+}

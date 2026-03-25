@@ -31,10 +31,10 @@ const PasswordChecked = React.memo(( { password }:Props) => {
     return (
         <section className="creator-section creator-checked">
 
-            <h3 className="title-topic">Password Checked</h3>
+            <h3 className="title-topic title-topic-center">Password Checked</h3>
 
             <form className="creator-checked__form" action="#" onSubmit={handleSubmit}>
-                <input className="creator-checked__inp" type="text" name={"password"} defaultValue={password} placeholder={"Password"} />
+                <input className="creator-checked__inp inp" type="text" name={"password"} defaultValue={password} placeholder={"Password"} />
                 <button className="creator-checked__btn btn-medium " >Check</button>
             </form>
 

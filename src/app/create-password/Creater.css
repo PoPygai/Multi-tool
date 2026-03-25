@@ -5,10 +5,7 @@
 .creator-section{
     padding-block: 20px;
 }
-.creator .title-topic::before,.title-topic::after{
-    content: "";
-    flex: 1;
-}
+
 .creator-info__form{
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -49,9 +46,6 @@
     padding: 5px;
     width: 50%;
     height: 55px;
-    border-radius: var(--border-radius);
-    border: 2px solid var(--gray);
-    margin-right: 20px;
 }
 
 

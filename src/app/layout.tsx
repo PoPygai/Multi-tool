@@ -4,6 +4,7 @@ import "@/styles/variables.css";
 import "@/styles/normalize.css";
 import AppShell from "@/components/AppShell";
 import React from "react";
+import ProviderContext from "@/lib/providers/ProviderContext";
 
 
 
@@ -19,12 +20,14 @@ export default function RootLayout({
 }>) {
 
   return (
-    <html lang="en">
-      <body>
-          <AppShell>
-              {children}
-          </AppShell>
-      </body>
-    </html>
+      <html lang="en">
+          <body>
+              <ProviderContext>
+                  <AppShell>
+                      {children}
+                  </AppShell>
+              </ProviderContext>
+          </body>
+      </html>
   );
 }

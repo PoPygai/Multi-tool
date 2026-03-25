@@ -83,7 +83,7 @@ const Creator = () => {
         <div className="wrapper creator">
 
             <section className="creator-section creator-menu">
-                <h3 className="title-topic">Password Information</h3>
+                <h3 className="title-topic title-topic-center">Password Information</h3>
 
                 <form className="creator-info__form">
 
@@ -135,7 +135,7 @@ const Creator = () => {
             </section>
 
             <section className="creator-section creator-password">
-                <h3 className="title-topic">Password Creator</h3>
+                <h3 className="title-topic title-topic-center">Password Creator</h3>
 
                 <div className="creator-password__main">
                     <h2 className="creator-password__title">

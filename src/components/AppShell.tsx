@@ -1,17 +1,18 @@
 "use client";
 
 
-import React, {useState} from 'react';
+import React, {useContext, useState} from 'react';
 import Aside from "@/components/Aside";
-import ModelWindowAddTask from "@/components/ModelWindowAddTask";
+import ModelWindowTask from "@/components/ModelWindowTask";
+import {ContextIsOpen} from "@/lib/providers/ProviderContext";
 
 const AppShell = ({ children }: { children: React.ReactNode }) => {
-    const [isOpen, setIsOpen] = useState(false);
+    const {isOpen, setIsOpen} = useContext(ContextIsOpen)
 
     return (
         <div className="app">
-            <Aside setIsOpen={setIsOpen} />
-            {isOpen && <ModelWindowAddTask setIsOpen={setIsOpen} />}
+            <Aside />
+            {isOpen && <ModelWindowTask setIsOpen={setIsOpen} />}
             <main>{children}</main>
         </div>
     );
